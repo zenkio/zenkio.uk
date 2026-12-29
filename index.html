@@ -150,6 +150,17 @@
     padding: 0 0 40px;
     font-size: 0.78rem;
     color: var(--muted);
+    display: flex;
+    gap: 16px;
+    align-items: baseline;
+  }
+
+  footer a {
+    color: var(--muted);
+  }
+
+  footer a:hover {
+    color: var(--accent);
   }
 
   @media (max-width: 480px) {
@@ -177,8 +188,20 @@
         <span class="proj-url">hoandduck.zenkio.uk</span>
       </a>
     </li>
+    <li>
+      <a href="https://bookmark-keeper.zenkio.uk" target="_blank" rel="noopener">
+        <div class="proj-left">
+          <div class="proj-name">Bookmark Keeper</div>
+          <div class="proj-desc">Free Chrome extension that turns messy bookmarks into a simple bookshelf.</div>
+        </div>
+        <span class="proj-url">bookmark-keeper.zenkio.uk</span>
+      </a>
+    </li>
   </ul>
 </main>
 
-<footer>© <span id="yr"></span> zenkio</footer>
+<footer>
+  <span>© <span id="yr"></span> zenkio</span>
+  <a href='/privacy-policy'>Privacy Policy</a>
+</footer>
 <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
